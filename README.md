@@ -12,15 +12,12 @@
 
 ## Skills
 
-| Area | Methods and tools |
+| Area | Practices |
 | --- | --- |
 | **Business analysis** | Requirements analysis, BRD/SRS, use cases, business rules, acceptance criteria, BPMN, UML (activity and sequence diagrams), ERDs |
-| **ERP** | Odoo, SAP S/4HANA, sales and procurement workflows, inventory, manufacturing, master data |
-| **Data analysis & BI** | SQL, Python, Excel PivotTables, Power BI, Looker Studio, star schemas, SQL Server, SSIS, SSAS, MDX, XGBoost, CatBoost |
-| **Software testing** | Acceptance criteria, pytest end-to-end tests, voucher regression tests, data quality checks, issue tracking with Jira |
-| **Web and backend** | React, TypeScript, Next.js, Vite, Tailwind CSS, Spring Boot, Laravel, FastAPI, Node.js/Express |
-| **Mobile and AI** | Flutter/Dart, Android Java, Kotlin/Jetpack Compose, MediaPipe, LiteRT, Gemini API |
-| **Data storage & collaboration** | Oracle, PostgreSQL, MySQL, SQLite, Firebase, Neo4j, Git/GitHub, Figma, StarUML, Mermaid, Trello, ClickUp |
+| **ERP** | Sales, procurement, inventory, and manufacturing workflows, plus master data |
+| **Data analysis & BI** | Data cleaning and validation, exploratory analysis, dashboards, dimensional modeling, forecasting, model benchmarking |
+| **Software testing** | End-to-end tests, regression tests, test data validation, defect tracking |
 
 ## Featured projects
 
@@ -67,12 +64,27 @@
 
 | Project | Contributions |
 | --- | --- |
-| **Startup Survival Data Warehouse & OLAP** | Wrote a Python cleaning script and star-schema documentation. Fixed SSIS time-key lookups and added SSAS hierarchies. Built Power BI reports on funding, product–market fit, and runway. Validated data sources and documented the Looker Studio handoff. |
+| [**Startup Survival Data Warehouse & OLAP**](https://github.com/tienlelttt/IS217-OLAP) | Wrote a Python cleaning script and star-schema documentation. Fixed SSIS time-key lookups and added SSAS hierarchies. Built Power BI reports on funding, product–market fit, and runway. Validated data sources and documented the Looker Studio handoff. |
 | [**BlueFood**](https://github.com/Yuu2006/IS208-Quan-ly-du-an-CNTT) | Specified six use cases for lot management and traceability. Built the admin layout, sign-in flow, and seven screen groups. Implemented account and partner APIs and contributed to shipment and lot-history APIs. [Admin UI](https://github.com/Yuu2006/IS208-Quan-ly-du-an-CNTT/commit/6c5cf0725495b56da63e5dcda8c33144521dc06c) · [API implementation](https://github.com/Yuu2006/IS208-Quan-ly-du-an-CNTT/commit/c2809805db3d4b4593787f9d85d7aa07ef1e3951) |
 | **SkillGraph** | AISC 2025 finalist team project for staffing recommendations and skills-gap analysis, using Neo4j, Python, FastAPI, and Gemini API. |
 | [**LegalQA prototype**](https://github.com/tienlelttt/test_LegalQA) | End-to-end pytest coverage for a legal document retrieval pipeline, including parsing, chunking, indexing, and retrieval with mock data. [Test source](https://github.com/tienlelttt/test_LegalQA/blob/main/tests/test_e2e_pipeline.py) |
 | [**SignBridge**](https://github.com/tienlelttt/NT118_SignBridge) | Gathered requirements, wrote BRD/SRS and acceptance criteria, and modeled 23 use cases. Trained a 6.6 MB LiteRT model for 1,173 classes, with 58.2% top-1 and 72.8% top-3 on 447 validated words from held-out signers. Implemented learning, account, journal, and settings features with local storage and Firebase. [UML documentation](https://github.com/tienlelttt/NT118_SignBridge/blob/develop/docs/brd/03_so_do_use_case_hoat_dong_tuan_tu.md) · [Model results](https://github.com/tienlelttt/NT118_SignBridge/blob/develop/README.md) |
 | [**Preschool Management System**](https://github.com/nvvinh-dev/Project-SE347) | Built teacher and school health workflows for attendance, child pickup, health records, and allergy alerts. Added absence follow-up and updated health and allergen forms. [Attendance follow-up](https://github.com/nvvinh-dev/Project-SE347/commit/27bf606f08f634ef97b2b335b09cd67e8ce11337) · [Allergy alerts](https://github.com/nvvinh-dev/Project-SE347/commit/da85b565432c7c010f1afd9449ce655091f9d07a) |
+
+## Tools and technologies
+
+| Area | Tools and technologies |
+| --- | --- |
+| **ERP platforms** | Odoo 19, SAP S/4HANA |
+| **Data & BI tools** | Excel PivotTables, Power BI, Looker Studio, SSIS, SSAS, MDX, XGBoost, CatBoost |
+| **Testing & issue tracking** | pytest, Jira |
+| **Programming & query languages** | SQL, Python, JavaScript, TypeScript, Java, PHP, Dart, Kotlin |
+| **Databases & storage** | SQL Server, Oracle Database, PostgreSQL, MySQL, SQLite, Cloud Firestore, Neo4j |
+| **Web development** | **Frontend** · HTML, CSS, React, Next.js, Vite, Tailwind CSS<br>**Backend** · Spring Boot, Laravel, FastAPI, Node.js/Express |
+| **Mobile development** | Flutter, Android (Java), Jetpack Compose, Firebase |
+| **Applied AI** | MediaPipe, LiteRT, Gemini API |
+| **Design & modeling tools** | Figma, StarUML, Mermaid |
+| **Version control & collaboration** | Git, GitHub, Trello, ClickUp |
 
 ## Leadership
 
