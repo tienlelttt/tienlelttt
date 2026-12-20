@@ -12,12 +12,20 @@
 
 ## Skills
 
-| Area | Practices |
+| Area | Skills and tools |
 | --- | --- |
 | **Business analysis** | Requirements analysis, BRD/SRS, use cases, business rules, acceptance criteria, BPMN, UML (activity and sequence diagrams), ERDs |
-| **ERP** | Sales, procurement, inventory, and manufacturing workflows, plus master data |
-| **Data analysis & BI** | Data cleaning and validation, exploratory analysis, dashboards, dimensional modeling, forecasting, model benchmarking |
-| **Software testing** | End-to-end tests, regression tests, test data validation, defect tracking |
+| **ERP** | Sales, procurement, inventory, and manufacturing workflows, plus master data · Odoo 19, SAP S/4HANA |
+| **Data analysis & BI** | Data cleaning and validation, exploratory analysis, dashboards, forecasting, model benchmarking · Excel PivotTables, Power BI, Looker Studio |
+| **Software testing** | End-to-end and regression testing, test data validation, defect tracking · pytest |
+| **Data warehousing & OLAP** | Dimensional modeling and star schemas · SSIS, SSAS, MDX |
+| **Databases & storage** | SQL Server, Oracle Database, PostgreSQL, MySQL, SQLite, Cloud Firestore, Neo4j |
+| **Design & modeling tools** | Figma, StarUML, Mermaid |
+| **Version control & collaboration** | Git, GitHub, Jira, Trello, ClickUp |
+| **Web development** | **Frontend** · React, Next.js, Vite, Tailwind CSS<br>**Backend** · Spring Boot, Laravel, FastAPI, Node.js/Express |
+| **Mobile development** | Flutter, Android, Jetpack Compose, Firebase |
+| **Applied AI** | XGBoost, CatBoost, MediaPipe, LiteRT, Gemini API |
+| **Languages** | SQL, Python, JavaScript, TypeScript, Java, PHP, Dart, Kotlin, HTML, CSS |
 
 ## Featured projects
 
@@ -70,21 +78,6 @@
 | [**LegalQA prototype**](https://github.com/tienlelttt/test_LegalQA) | End-to-end pytest coverage for a legal document retrieval pipeline, including parsing, chunking, indexing, and retrieval with mock data. [Test source](https://github.com/tienlelttt/test_LegalQA/blob/main/tests/test_e2e_pipeline.py) |
 | [**SignBridge**](https://github.com/tienlelttt/NT118_SignBridge) | Gathered requirements, wrote BRD/SRS and acceptance criteria, and modeled 23 use cases. Trained a 6.6 MB LiteRT model for 1,173 classes, with 58.2% top-1 and 72.8% top-3 on 447 validated words from held-out signers. Implemented learning, account, journal, and settings features with local storage and Firebase. [UML documentation](https://github.com/tienlelttt/NT118_SignBridge/blob/develop/docs/brd/03_so_do_use_case_hoat_dong_tuan_tu.md) · [Model results](https://github.com/tienlelttt/NT118_SignBridge/blob/develop/README.md) |
 | [**Preschool Management System**](https://github.com/nvvinh-dev/Project-SE347) | Built teacher and school health workflows for attendance, child pickup, health records, and allergy alerts. Added absence follow-up and updated health and allergen forms. [Attendance follow-up](https://github.com/nvvinh-dev/Project-SE347/commit/27bf606f08f634ef97b2b335b09cd67e8ce11337) · [Allergy alerts](https://github.com/nvvinh-dev/Project-SE347/commit/da85b565432c7c010f1afd9449ce655091f9d07a) |
-
-## Tools and technologies
-
-| Area | Tools and technologies |
-| --- | --- |
-| **ERP platforms** | Odoo 19, SAP S/4HANA |
-| **Data & BI tools** | Excel PivotTables, Power BI, Looker Studio, SSIS, SSAS, MDX, XGBoost, CatBoost |
-| **Testing & issue tracking** | pytest, Jira |
-| **Programming & query languages** | SQL, Python, JavaScript, TypeScript, Java, PHP, Dart, Kotlin |
-| **Databases & storage** | SQL Server, Oracle Database, PostgreSQL, MySQL, SQLite, Cloud Firestore, Neo4j |
-| **Web development** | **Frontend** · HTML, CSS, React, Next.js, Vite, Tailwind CSS<br>**Backend** · Spring Boot, Laravel, FastAPI, Node.js/Express |
-| **Mobile development** | Flutter, Android (Java), Jetpack Compose, Firebase |
-| **Applied AI** | MediaPipe, LiteRT, Gemini API |
-| **Design & modeling tools** | Figma, StarUML, Mermaid |
-| **Version control & collaboration** | Git, GitHub, Trello, ClickUp |
 
 ## Leadership
 
