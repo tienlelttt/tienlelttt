@@ -22,10 +22,8 @@
 | **Databases & storage** | SQL Server, Oracle Database, PostgreSQL, MySQL, SQLite, Cloud Firestore, Neo4j |
 | **Design & modeling tools** | Figma, StarUML, Mermaid |
 | **Version control & collaboration** | Git, GitHub, Jira, Trello, ClickUp |
-| **Web development** | **Frontend** · React, Next.js, Vite, Tailwind CSS<br>**Backend** · Spring Boot, Laravel, FastAPI, Node.js/Express |
 | **Mobile development** | Flutter, Android, Jetpack Compose, Firebase |
-| **Applied AI** | XGBoost, CatBoost, MediaPipe, LiteRT, Gemini API |
-| **Languages** | SQL, Python, JavaScript, TypeScript, Java, PHP, Dart, Kotlin, HTML, CSS |
+| **Development** | React, Next.js, Vite, Tailwind CSS, Spring Boot, Laravel, FastAPI, Node.js/Express<br>SQL, Python, JavaScript, TypeScript, Java, PHP, Dart, Kotlin, HTML, CSS |
 
 ## Featured projects
 
@@ -58,6 +56,16 @@
 
 [Sales BPMN model](https://github.com/tienlelttt/IS336_Odoo/blob/main/bpmn/QT1_ban_hang.png) · [Process review](https://github.com/tienlelttt/IS336_Odoo/blob/main/RA_SOAT_QUY_TRINH.md)
 
+### [Startup Survival Data Warehouse & OLAP](https://github.com/tienlelttt/IS217-OLAP)
+
+**Data preparation · Warehouse modeling · BI reporting**
+
+- **Team scope** · SQL Server warehouse with one fact table and six dimensions, SSIS data loading, and an SSAS cube for MDX analysis.
+- **Data preparation and modeling** · Wrote a Python cleaning script and documented the star schema. Fixed the SSIS time-key lookup and added SSAS hierarchies for outcome, industry, and founding-year cohorts.
+- **Reporting** · Built Power BI reports on funding, product–market fit, and cash runway. Validated data sources and documented the Looker Studio handoff.
+
+[Warehouse schema](https://github.com/tienlelttt/IS217-OLAP/blob/main/Database/DDL_Create_Tables.sql) · [Reporting handoff](https://github.com/tienlelttt/IS217-OLAP/blob/main/Document/Reporting/HANDOFF_REPORTING.md)
+
 ### [Retail Demand Forecasting (Walmart M5)](https://github.com/haiphamt/IS403.R11-M5-Competition)
 
 **Data preparation · Model benchmarking**
@@ -72,7 +80,6 @@
 
 | Project | Contributions |
 | --- | --- |
-| [**Startup Survival Data Warehouse & OLAP**](https://github.com/tienlelttt/IS217-OLAP) | Wrote a Python cleaning script and star-schema documentation. Fixed SSIS time-key lookups and added SSAS hierarchies. Built Power BI reports on funding, product–market fit, and runway. Validated data sources and documented the Looker Studio handoff. |
 | [**BlueFood**](https://github.com/Yuu2006/IS208-Quan-ly-du-an-CNTT) | Specified six use cases for lot management and traceability. Built the admin layout, sign-in flow, and seven screen groups. Implemented account and partner APIs and contributed to shipment and lot-history APIs. [Admin UI](https://github.com/Yuu2006/IS208-Quan-ly-du-an-CNTT/commit/6c5cf0725495b56da63e5dcda8c33144521dc06c) · [API implementation](https://github.com/Yuu2006/IS208-Quan-ly-du-an-CNTT/commit/c2809805db3d4b4593787f9d85d7aa07ef1e3951) |
 | **SkillGraph** | AISC 2025 finalist team project for staffing recommendations and skills-gap analysis, using Neo4j, Python, FastAPI, and Gemini API. |
 | [**LegalQA prototype**](https://github.com/tienlelttt/test_LegalQA) | End-to-end pytest coverage for a legal document retrieval pipeline, including parsing, chunking, indexing, and retrieval with mock data. [Test source](https://github.com/tienlelttt/test_LegalQA/blob/main/tests/test_e2e_pipeline.py) |
