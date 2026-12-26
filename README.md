@@ -2,7 +2,7 @@
 
 # Tiền Lê
 
-**Business&nbsp;Analysis&nbsp;·&nbsp;Data&nbsp;&amp;&nbsp;BI&emsp;Software&nbsp;Testing&nbsp;·&nbsp;AI&#8209;Assisted&nbsp;Dev**  
+**Business&nbsp;Analysis&nbsp;·&nbsp;Data&nbsp;&amp;&nbsp;BI&nbsp;&middot; Software&nbsp;Testing&nbsp;·&nbsp;AI&#8209;Assisted&nbsp;Dev**  
 Information Systems student at UIT.
 
 [**Featured projects ↓**](#featured-projects) · [All projects](#all-projects) · [Skills](#skills) · [Email](mailto:ttienlelttt@gmail.com)
