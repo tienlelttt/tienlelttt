@@ -7,23 +7,12 @@
 </p>
 
 <p align="center">
-  <a href="#skills">Skills</a> · <a href="#featured-projects">Featured projects</a> · <a href="#additional-projects">Additional projects</a> · <a href="https://github.com/tienlelttt?tab=repositories">All repositories</a>
+  <img src="assets/profile-banner.png" alt="Illustration connecting business workflows, data analysis, and software testing" width="720">
 </p>
 
-## Skills
-
-| Area | Skills and tools |
-| --- | --- |
-| **Business analysis** | Requirements analysis, BRD/SRS, use cases, business rules, acceptance criteria, BPMN, UML (activity and sequence diagrams), ERDs |
-| **ERP** | Sales, procurement, inventory, and manufacturing workflows, plus master data · Odoo 19, SAP S/4HANA |
-| **Data analysis & BI** | Data cleaning and validation, exploratory analysis, dashboards, forecasting, model benchmarking · Excel PivotTables, Power BI, Looker Studio |
-| **Software testing** | End-to-end and regression testing, test data validation, defect tracking · pytest |
-| **Data warehousing & OLAP** | Dimensional modeling and star schemas · SSIS, SSAS, MDX |
-| **Databases & storage** | SQL Server, Oracle Database, PostgreSQL, MySQL, SQLite, Cloud Firestore, Neo4j |
-| **Design & modeling tools** | Figma, StarUML, Mermaid |
-| **Version control & collaboration** | Git, GitHub, Jira, Trello, ClickUp |
-| **Mobile development** | Flutter, Android, Jetpack Compose, Firebase |
-| **Development** | React, Next.js, Vite, Tailwind CSS, Spring Boot, Laravel, FastAPI, Node.js/Express<br>SQL, Python, JavaScript, TypeScript, Java, PHP, Dart, Kotlin, HTML, CSS |
+<p align="center">
+  <strong><a href="#featured-projects">Featured projects</a> · <a href="#all-projects">All projects</a></strong> · <a href="#skills">Skills</a>
+</p>
 
 ## Featured projects
 
@@ -45,13 +34,14 @@
 - **Requirements and mobile UI** · Documented workflows and implemented the medication cabinet, dose logging, and reminders in Flutter.
 - **Data integration** · Integrated five SQLite migrations and synchronized dose records with FastAPI. Derived adherence streaks and displayed 7- and 30-day views.
 
-[Use case specifications](https://github.com/haiphamt/MediTwin/blob/main/docs/02-nghiep-vu/dac-ta-use-case.md) · [SQLite integration](https://github.com/haiphamt/MediTwin/commit/091b309077c9652aefa9c195f3336e701154b0a6) · [Adherence tracking](https://github.com/haiphamt/MediTwin/commit/cb721a94bd5da2c45b1fa215f34e45f2439d8e3c)
+[Use case specifications](https://github.com/haiphamt/MediTwin/blob/main/docs/02-nghiep-vu/dac-ta-use-case.md) · [SQLite integration](https://github.com/haiphamt/MediTwin/commit/091b309077c9652aefa9c195f3336e701154b0a6) · [Adherence tracking](https://github.com/haiphamt/MediTwin/commit/cb721a94bd5da2c45b1fa215f34e45f2439d8e3c) · [Project status](https://github.com/haiphamt/MediTwin/blob/main/PROJECT_STATUS.md)
 
 ### [Bảo Hân ERP (Odoo 19)](https://github.com/tienlelttt/IS336_Odoo)
 
 **Sales workflow · BPMN · Odoo integration**
 
-- **Process modeling** · Co-designed BPMN models for five workflows. Focused on sales rules for customer-group pricing, overdue balances, and invoicing against delivered quantities.
+- **Team scope** · Implemented Odoo 19 for a bakery across five business workflows.
+- **Process modeling** · Co-designed the BPMN models and focused on sales rules for customer-group pricing, overdue balances, and invoicing against delivered quantities.
 - **Implementation** · Contributed to REST and JSON-2 integration, near-expiry handling, master data, Telegram notifications, and the e-commerce website.
 
 [Sales BPMN model](https://github.com/tienlelttt/IS336_Odoo/blob/main/bpmn/QT1_ban_hang.png) · [Process review](https://github.com/tienlelttt/IS336_Odoo/blob/main/RA_SOAT_QUY_TRINH.md)
@@ -76,15 +66,35 @@
 
 [Data preparation](https://github.com/haiphamt/IS403.R11-M5-Competition/commit/efb8dcec25fb82f3427fe4ce09e787c1866c1664) · [Benchmark handoff](https://github.com/haiphamt/IS403.R11-M5-Competition/tree/main/benchmarks/c02) · [Pilot results](https://github.com/haiphamt/IS403.R11-M5-Competition/blob/main/results/tables/test/metrics_summary.csv)
 
-## Additional projects
+## All projects
 
-| Project | Contributions |
+| Repository | Overview and contributions |
 | --- | --- |
+| [**Digital Travel ERP**](https://github.com/tienlelttt/SE104_DigitalTravelERP) | Led business analysis and built the customer and tour guide portals for a travel operations ERP. [Laravel / MySQL version](https://github.com/tienlelttt/DoAnWeb-TravelERP) |
+| [**MediTwin**](https://github.com/haiphamt/MediTwin) | Led the medication management project and built Flutter workflows for reminders, dose logging, and adherence. |
+| [**Bảo Hân ERP (Odoo 19)**](https://github.com/tienlelttt/IS336_Odoo) | Modeled bakery sales workflows and contributed to Odoo integration. |
+| [**Startup Survival Data Warehouse & OLAP**](https://github.com/tienlelttt/IS217-OLAP) | Prepared data, documented the star schema, and built Power BI reports on startup outcomes. |
+| [**Retail Demand Forecasting (Walmart M5)**](https://github.com/haiphamt/IS403.R11-M5-Competition) | Prepared the 1,200-series pilot sample and benchmarked XGBoost and CatBoost. |
 | [**BlueFood**](https://github.com/Yuu2006/IS208-Quan-ly-du-an-CNTT) | Specified six use cases for lot management and traceability. Built the admin layout, sign-in flow, and seven screen groups. Implemented account and partner APIs and contributed to shipment and lot-history APIs. [Admin UI](https://github.com/Yuu2006/IS208-Quan-ly-du-an-CNTT/commit/6c5cf0725495b56da63e5dcda8c33144521dc06c) · [API implementation](https://github.com/Yuu2006/IS208-Quan-ly-du-an-CNTT/commit/c2809805db3d4b4593787f9d85d7aa07ef1e3951) |
-| **SkillGraph** | AISC 2025 finalist team project for staffing recommendations and skills-gap analysis, using Neo4j, Python, FastAPI, and Gemini API. |
+| [**SkillGraph**](https://github.com/tienlelttt/AISC25_SkillGraph) | AISC 2025 finalist team project for staffing recommendations and skills-gap analysis, using Neo4j, Python, FastAPI, and Gemini API. [Facebook announcement](https://www.facebook.com/share/p/1Ljju4Lejx/) · [UIT results](https://httt.uit.edu.vn/aisc25-tong-ket-vong-chung-ket-cuoc-thi-hoc-thuat-khoa-he-thong-thong-tin-nam-2025/) |
 | [**LegalQA prototype**](https://github.com/tienlelttt/test_LegalQA) | End-to-end pytest coverage for a legal document retrieval pipeline, including parsing, chunking, indexing, and retrieval with mock data. [Test source](https://github.com/tienlelttt/test_LegalQA/blob/main/tests/test_e2e_pipeline.py) |
 | [**SignBridge**](https://github.com/tienlelttt/NT118_SignBridge) | Gathered requirements, wrote BRD/SRS and acceptance criteria, and modeled 23 use cases. Trained a 6.6 MB LiteRT model for 1,173 classes, with 58.2% top-1 and 72.8% top-3 on 447 validated words from held-out signers. Implemented learning, account, journal, and settings features with local storage and Firebase. [UML documentation](https://github.com/tienlelttt/NT118_SignBridge/blob/develop/docs/brd/03_so_do_use_case_hoat_dong_tuan_tu.md) · [Model results](https://github.com/tienlelttt/NT118_SignBridge/blob/develop/README.md) |
 | [**Preschool Management System**](https://github.com/nvvinh-dev/Project-SE347) | Built teacher and school health workflows for attendance, child pickup, health records, and allergy alerts. Added absence follow-up and updated health and allergen forms. [Attendance follow-up](https://github.com/nvvinh-dev/Project-SE347/commit/27bf606f08f634ef97b2b335b09cd67e8ce11337) · [Allergy alerts](https://github.com/nvvinh-dev/Project-SE347/commit/da85b565432c7c010f1afd9449ce655091f9d07a) |
+
+## Skills
+
+| Area | Skills and tools |
+| --- | --- |
+| **Business analysis** | Requirements analysis, BRD/SRS, use cases, business rules, acceptance criteria, BPMN, UML (activity and sequence diagrams), ERDs |
+| **ERP** | Sales, procurement, inventory, and manufacturing workflows, plus master data · Odoo 19, SAP S/4HANA |
+| **Data analysis & BI** | Data cleaning and validation, exploratory analysis, dashboards, forecasting, model benchmarking · Excel PivotTables, Power BI, Looker Studio |
+| **Software testing** | End-to-end and regression testing, test data validation, defect tracking · pytest |
+| **Data warehousing & OLAP** | Dimensional modeling and star schemas · SSIS, SSAS, MDX |
+| **Databases & storage** | SQL Server, Oracle Database, PostgreSQL, MySQL, SQLite, Cloud Firestore, Neo4j |
+| **Design & modeling tools** | Figma, StarUML, Mermaid |
+| **Version control & collaboration** | Git, GitHub, Jira, Trello, ClickUp |
+| **Mobile development** | Flutter, Android, Jetpack Compose, Firebase |
+| **Development** | React, Next.js, Vite, Tailwind CSS, Spring Boot, Laravel, FastAPI, Node.js/Express<br>SQL, Python, JavaScript, TypeScript, Java, PHP, Dart, Kotlin, HTML, CSS |
 
 ## Leadership
 
