@@ -68,7 +68,7 @@ A data warehouse and reporting project for exploring how startup outcomes vary b
 | **Design & modeling tools** | Figma, StarUML, Mermaid |
 | **Version control & collaboration** | Git, GitHub, Jira, Trello, ClickUp |
 | **Mobile development** | Flutter, Android, Jetpack Compose, Firebase |
-| **Development** | React, Next.js, Vite, Tailwind CSS, Spring Boot, Laravel, FastAPI, Node.js/Express<br>SQL, Python, JavaScript, TypeScript, Java, PHP, Dart, Kotlin, HTML, CSS |
+| **Development** | React, Next.js, Vite, Tailwind CSS, Spring Boot, Laravel, FastAPI, Node.js/Express<br>SQL, Python, JavaScript, TypeScript, Java, PHP, Dart, Kotlin, HTML, CSS<br>AI-assisted development |
 
 ## Leadership
 
