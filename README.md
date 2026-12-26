@@ -35,17 +35,6 @@ A medication management app designed for individuals and families. The personal 
 
 [Use case specifications](https://github.com/haiphamt/MediTwin/blob/main/docs/02-nghiep-vu/dac-ta-use-case.md) · [SQLite integration](https://github.com/haiphamt/MediTwin/commit/091b309077c9652aefa9c195f3336e701154b0a6) · [Adherence tracking](https://github.com/haiphamt/MediTwin/commit/cb721a94bd5da2c45b1fa215f34e45f2439d8e3c) · [Project status](https://github.com/haiphamt/MediTwin/blob/main/PROJECT_STATUS.md)
 
-### [Bảo Hân ERP (Odoo 19)](https://github.com/tienlelttt/IS336_Odoo)
-
-An Odoo 19 ERP course project for a bakery that produces fresh and frozen goods. It connects sales, purchasing, production, inventory, and accounting, with rules for overdue balances and stock nearing expiry.
-
-**Sales workflow · BPMN · Odoo integration**
-
-- **Process modeling** · Co-designed the BPMN models and focused on sales rules for customer-group pricing, overdue balances, and invoicing against delivered quantities.
-- **Implementation** · Contributed to REST and JSON-2 integration, near-expiry handling, master data, Telegram notifications, and the e-commerce website.
-
-[Sales BPMN model](https://github.com/tienlelttt/IS336_Odoo/blob/main/bpmn/QT1_ban_hang.png) · [Process review](https://github.com/tienlelttt/IS336_Odoo/blob/main/RA_SOAT_QUY_TRINH.md)
-
 ### [Startup Survival Data Warehouse & OLAP](https://github.com/tienlelttt/IS217-OLAP)
 
 A data warehouse and reporting project for exploring how startup outcomes vary by industry and founding cohort. An OLAP cube supports comparisons across those groups, and BI reports show funding, product–market fit, and cash runway.
