@@ -1,11 +1,6 @@
 # Tiền Lê
 
-**Information Systems student at VNUHCM–UIT**  
-I document business workflows, build reports, and test the applications that support them.
-
-| Business Analysis & ERP | Data Analysis | Software Testing |
-| --- | --- | --- |
-| [Odoo sales BPMN](https://github.com/tienlelttt/IS336_Odoo/blob/main/bpmn/QT1_ban_hang.png) | [Startup BI reports](https://github.com/tienlelttt/IS217-OLAP/blob/main/Document/Reporting/HANDOFF_REPORTING.md) | [Voucher test update](https://github.com/Yuu2006/Digital-Travel_ERP/commit/f1f5f21142cda94fa572229ca416020925ce8fc7) |
+**Information Systems student at VNUHCM–UIT**
 
 [**Featured projects**](#featured-projects) · [**All projects**](#all-projects) · [Skills](#skills) · [ttienlelttt@gmail.com](mailto:ttienlelttt@gmail.com)
 
