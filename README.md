@@ -61,7 +61,6 @@ A data warehouse and reporting project for exploring how startup outcomes vary b
 | Area | Skills and tools |
 | --- | --- |
 | **Business analysis** | Requirements analysis, BRD/SRS, use cases, business rules, acceptance criteria, BPMN, UML (activity and sequence diagrams), ERDs |
-| **ERP** | Sales, procurement, inventory, and manufacturing workflows, plus master data · Odoo 19, SAP S/4HANA |
 | **Data analysis & BI** | Data cleaning and validation, exploratory analysis, dashboards, forecasting, model benchmarking · Excel PivotTables, Power BI, Looker Studio |
 | **Software testing** | End-to-end and regression testing, test data validation, defect tracking · pytest |
 | **Data warehousing & OLAP** | Dimensional modeling and star schemas · SSIS, SSAS, MDX |
