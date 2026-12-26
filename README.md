@@ -1,17 +1,23 @@
 # Tiền Lê
 
-**Business Analysis & ERP · Data Analysis · Software Testing**  
-Information Systems student at the University of Information Technology, VNUHCM
+**Information Systems student at VNUHCM–UIT**  
+I document business workflows, build reports, and test the applications that support them.
 
-[Featured projects](#featured-projects) · [All projects](#all-projects) · [Skills](#skills) · [Email](mailto:ttienlelttt@gmail.com)
+| Business Analysis & ERP | Data Analysis | Software Testing |
+| --- | --- | --- |
+| [Odoo sales BPMN](https://github.com/tienlelttt/IS336_Odoo/blob/main/bpmn/QT1_ban_hang.png) | [Startup BI reports](https://github.com/tienlelttt/IS217-OLAP/blob/main/Document/Reporting/HANDOFF_REPORTING.md) | [Voucher test update](https://github.com/Yuu2006/Digital-Travel_ERP/commit/f1f5f21142cda94fa572229ca416020925ce8fc7) |
+
+[**Featured projects**](#featured-projects) · [**All projects**](#all-projects) · [Skills](#skills) · [Email](mailto:ttienlelttt@gmail.com)
 
 ## Featured projects
 
 ### [Digital Travel ERP](https://github.com/tienlelttt/SE104_DigitalTravelERP)
 
+A travel operations ERP that connects tour booking and payments with guide assignments and on-tour operations. It gives customers, tour guides, and operations staff their own portals for the same trip.
+
 **Team lead · Business analysis · Frontend · Testing**
 
-- **Team scope** · 8 ERP modules, 68 use cases, and three portals for travel operations.
+- **Team scope** · 8 ERP modules and 68 use cases.
 - **Requirements and UML** · Specified and modeled 19 use cases for digital passports, booking, payments, and promotions. Drew sequence diagrams for 20 tour product use cases.
 - **Delivery and testing** · Built the customer and tour guide portals, including checkout, guide schedules, attendance, green points, incident reports, and expense claims. Updated voucher tests to use dates relative to the test run.
 
@@ -19,9 +25,11 @@ Information Systems student at the University of Information Technology, VNUHCM
 
 ### [MediTwin](https://github.com/haiphamt/MediTwin)
 
+A medication management app designed for individuals and families. The personal medication workflow links a digital medicine cabinet and dose reminders to adherence summaries based on logged doses.
+
 **Team lead · Requirements · Flutter development**
 
-- **Team scope** · 23 use cases for personal and family medication management.
+- **Team scope** · 23 use cases for medication management, family sharing, community, and consultation.
 - **Requirements and mobile UI** · Documented workflows and implemented the medication cabinet, dose logging, and reminders in Flutter.
 - **Data integration** · Integrated five SQLite migrations and synchronized dose records with FastAPI. Derived adherence streaks and displayed 7- and 30-day views.
 
@@ -29,15 +37,18 @@ Information Systems student at the University of Information Technology, VNUHCM
 
 ### [Bảo Hân ERP (Odoo 19)](https://github.com/tienlelttt/IS336_Odoo)
 
+An Odoo 19 ERP course project for a bakery that produces fresh and frozen goods. It connects sales, purchasing, production, inventory, and accounting, with rules for overdue balances and stock nearing expiry.
+
 **Sales workflow · BPMN · Odoo integration**
 
-- **Team scope** · Implemented Odoo 19 for a bakery across five business workflows.
 - **Process modeling** · Co-designed the BPMN models and focused on sales rules for customer-group pricing, overdue balances, and invoicing against delivered quantities.
 - **Implementation** · Contributed to REST and JSON-2 integration, near-expiry handling, master data, Telegram notifications, and the e-commerce website.
 
 [Sales BPMN model](https://github.com/tienlelttt/IS336_Odoo/blob/main/bpmn/QT1_ban_hang.png) · [Process review](https://github.com/tienlelttt/IS336_Odoo/blob/main/RA_SOAT_QUY_TRINH.md)
 
 ### [Startup Survival Data Warehouse & OLAP](https://github.com/tienlelttt/IS217-OLAP)
+
+A data warehouse and reporting project for exploring how startup outcomes vary by industry and founding cohort. An OLAP cube supports comparisons across those groups, and BI reports show funding, product–market fit, and cash runway.
 
 **Data preparation · Warehouse modeling · BI reporting**
 
@@ -46,16 +57,6 @@ Information Systems student at the University of Information Technology, VNUHCM
 - **Reporting** · Built Power BI reports on funding, product–market fit, and cash runway. Validated data sources and documented the Looker Studio handoff.
 
 [Warehouse schema](https://github.com/tienlelttt/IS217-OLAP/blob/main/Database/DDL_Create_Tables.sql) · [Reporting handoff](https://github.com/tienlelttt/IS217-OLAP/blob/main/Document/Reporting/HANDOFF_REPORTING.md)
-
-### [Retail Demand Forecasting (Walmart M5)](https://github.com/haiphamt/IS403.R11-M5-Competition)
-
-**Data preparation · Model benchmarking**
-
-- **Team scope** · 28-day demand forecasting for 30,490 product–store series.
-- **Data analysis** · Selected a stratified sample of 1,200 series, created time-based splits, performed data quality checks, and analyzed the training data.
-- **Pilot results** · Benchmarked XGBoost and CatBoost and analyzed feature importance. Both models achieved approximately **0.768 macro-RMSSE** against **0.997** for Seasonal Naive on the pilot test set.
-
-[Data preparation](https://github.com/haiphamt/IS403.R11-M5-Competition/commit/efb8dcec25fb82f3427fe4ce09e787c1866c1664) · [Benchmark handoff](https://github.com/haiphamt/IS403.R11-M5-Competition/tree/main/benchmarks/c02) · [Pilot results](https://github.com/haiphamt/IS403.R11-M5-Competition/blob/main/results/tables/test/metrics_summary.csv)
 
 ## All projects
 
