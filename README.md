@@ -1,18 +1,9 @@
-<h1 align="center">Tiền Lê</h1>
+# Tiền Lê
 
-<p align="center">
-  <strong>Business Analysis &amp; ERP · Data Analysis · Software Testing</strong><br>
-  Third-year Information Systems student · University of Information Technology, VNUHCM<br>
-  <a href="mailto:ttienlelttt@gmail.com">ttienlelttt@gmail.com</a>
-</p>
+**Business Analysis & ERP · Data Analysis · Software Testing**  
+Information Systems student at the University of Information Technology, VNUHCM
 
-<p align="center">
-  <img src="assets/profile-banner.png" alt="Illustration connecting business workflows, data analysis, and software testing" width="720">
-</p>
-
-<p align="center">
-  <strong><a href="#featured-projects">Featured projects</a> · <a href="#all-projects">All projects</a></strong> · <a href="#skills">Skills</a>
-</p>
+[Featured projects](#featured-projects) · [All projects](#all-projects) · [Skills](#skills) · [Email](mailto:ttienlelttt@gmail.com)
 
 ## Featured projects
 
