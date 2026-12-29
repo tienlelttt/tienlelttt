@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 44 860 224" role="img" aria-labelledby="t">
+  <title id="t">Tiền Lê, with a panda resting on a bamboo stalk</title>
+  <style>
+    .name{fill:none;stroke:#f0f6fc;stroke-width:16;stroke-linecap:round;stroke-linejoin:round}
+    .mark{stroke-width:10}
+    .dot{fill:#6fa84b}
+    .fur{fill:#f4f6f1;stroke:#0d1117;stroke-width:4;stroke-linejoin:round}
+    .black{fill:#46515d}
+    .limb{fill:none;stroke:#46515d;stroke-width:34;stroke-linecap:round}
+    .line{fill:none;stroke:#46515d;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+    .eye{fill:#fff}
+    .cheek,.pad{fill:#f4a9a0}
+    .stalk{fill:#8dc063}
+    .shade{fill:#6fa84b}
+    @media (prefers-reduced-motion:no-preference){
+      .blink{transform-box:fill-box;transform-origin:center;animation:blink 6s infinite}
+      .swing{transform-origin:782px 170px;animation:swing 4s ease-in-out infinite alternate}
+    }
+    @keyframes blink{0%,95%,100%{transform:scaleY(1)}97.5%{transform:scaleY(.1)}}
+    @keyframes swing{from{transform:rotate(-4deg)}to{transform:rotate(5deg)}}
+  </style>
+
+  <!-- thân trúc -->
+  <g>
+    <rect class="stalk" x="14" y="197" width="832" height="18" rx="7"/>
+    <path class="shade" d="M14 208H846A7 7 0 0 1 839 215H21A7 7 0 0 1 14 208Z"/>
+    <g class="shade">
+      <rect x="116" y="194" width="8" height="24" rx="4"/><rect x="284" y="194" width="8" height="24" rx="4"/>
+      <rect x="452" y="194" width="8" height="24" rx="4"/><rect x="722" y="194" width="8" height="24" rx="4"/>
+    </g>
+    <g transform="translate(456 214)">
+      <path class="stalk" d="M0 0C14 0 40 8 52 26C32 28 10 18 0 0Z"/>
+      <path class="shade" d="M0 0C6 10 10 26 2 40C-10 30 -10 12 0 0Z"/>
+    </g>
+    <g transform="translate(120 214)">
+      <path class="shade" d="M0 0C-14 0 -38 6 -50 24C-30 27 -10 18 0 0Z"/>
+      <path class="stalk" d="M0 0C10 6 18 20 16 36C2 30 -4 14 0 0Z"/>
+    </g>
+  </g>
+
+  <!-- Tiền Lê -->
+  <g class="name" transform="translate(4 3)">
+    <path d="M36 80H112M74 80V186"/>
+    <path d="M142 124V186"/>
+    <path d="M172 154H234A32 32 0 1 0 224.600 176.600"/>
+    <path d="M264 124V186M264 152A29 29 0 0 1 322 152V186"/>
+    <path d="M376 80V186H436"/>
+    <path d="M458 154H520A32 32 0 1 0 510.600 176.600"/>
+    <path class="mark" d="M184 101L202 86L220 101M228 62L240 78M470 101L488 86L506 101"/>
+  </g>
+  <circle class="dot" cx="146" cy="97" r="10.500"/>
+
+  <!-- gấu trúc -->
+  <g>
+    <circle class="fur" cx="820" cy="150" r="12"/>
+    <path class="fur" d="M640 200V112C690 78 778 84 806 128C822 156 822 184 808 200Z"/>
+    <path class="black" d="M640 200V112C660 98 684 92 706 92C722 124 722 168 708 200Z"/>
+    <g class="swing"><path class="black" d="M752 172C752 148 792 142 806 168C814 184 812 206 810 226C808 246 772 246 770 228C770 212 752 196 752 172Z"/><ellipse class="pad" cx="790" cy="228" rx="8" ry="7"/></g>
+    <g transform="translate(636 146)">
+      <circle class="black" cx="-50" cy="-42" r="21"/><circle class="black" cx="48" cy="-45" r="21"/>
+      <path class="fur" d="M0 -58C42 -58 72 -32 72 4C72 40 40 58 0 58C-40 58 -72 40 -72 4C-72 -32 -42 -58 0 -58Z"/>
+      <ellipse class="cheek" cx="-52" cy="26" rx="10" ry="6.500"/><ellipse class="cheek" cx="42" cy="26" rx="10" ry="6.500"/>
+      <ellipse class="black" cx="-35" cy="2" rx="16" ry="21" transform="rotate(28 -35 2)"/>
+      <ellipse class="black" cx="25" cy="2" rx="16" ry="21" transform="rotate(-28 25 2)"/>
+      <g class="blink"><circle class="eye" cx="-34" cy="0" r="8.500"/><circle class="black" cx="-36" cy="0.500" r="6"/><circle class="eye" cx="-38" cy="-2" r="2"/></g>
+      <g class="blink"><circle class="eye" cx="23" cy="0" r="8.500"/><circle class="black" cx="21" cy="0.500" r="6"/><circle class="eye" cx="19" cy="-2" r="2"/></g>
+      <ellipse class="black" cx="-6" cy="20" rx="9" ry="6"/>
+      <path class="line" d="M-6 25V31M-17 30Q-12 38 -6 31Q0 38 5 30"/>
+    </g>
+    <path class="limb" d="M576 197C570 205 570 214 572 226M698 197C704 205 704 214 702 226"/>
+  </g>
+</svg>

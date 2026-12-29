@@ -1,6 +1,9 @@
 <div align="center">
 
-# Tiền Lê
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header.svg" alt="Tiền Lê, with a panda resting on a bamboo stalk" width="100%">
+</picture>
 
 I am an Information Systems student at UIT.<br>
 I focus on business analysis, software testing, and data.
