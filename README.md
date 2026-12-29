@@ -15,14 +15,14 @@ I focus on business analysis, software testing, and data.
 | Area | Skills and tools |
 | --- | --- |
 | **Business analysis** | Requirements analysis, BRD/SRS, use cases, business rules, acceptance criteria, BPMN, UML (activity and sequence diagrams), ERDs |
-| **Data analysis & BI** | Data cleaning and validation, exploratory analysis, dashboards, forecasting, model benchmarking · Excel PivotTables, Power BI, Looker Studio |
+| **Data analysis & BI** | Data cleaning and validation, exploratory analysis, dashboards, forecasting, model benchmarking · Python, Excel PivotTables, Power BI, Looker Studio |
 | **Software testing** | End-to-end and regression testing, test data validation, defect tracking · pytest |
 | **Data warehousing & OLAP** | Dimensional modeling and star schemas · SSIS, SSAS, MDX |
-| **Databases & storage** | SQL Server, Oracle Database, PostgreSQL, MySQL, SQLite, Cloud Firestore |
+| **Databases & storage** | SQL, SQL Server, Oracle Database, PostgreSQL, MySQL, SQLite, Cloud Firestore |
 | **Design & modeling tools** | StarUML, Mermaid |
 | **Version control & collaboration** | Git, GitHub, Jira, Trello, ClickUp |
-| **Mobile development** | Flutter, Android, Firebase |
-| **Development**<br>AI-assisted development | Vite, Tailwind CSS<br>SQL, Python, JavaScript, TypeScript, Java, Dart, HTML, CSS |
+| **Programming basics** | Java, PHP (basic syntax and structure) · HTML, CSS (reading level) |
+| **AI-assisted development** | Prompting AI to build course projects, then testing the results against requirements |
 
 ## Projects
 
