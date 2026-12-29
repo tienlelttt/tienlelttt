@@ -18,8 +18,8 @@ I focus on business analysis, software testing, and data.
 | **Data analysis & BI** | Data cleaning and validation, exploratory analysis, dashboards, forecasting, model benchmarking · Excel PivotTables, Power BI, Looker Studio |
 | **Software testing** | End-to-end and regression testing, test data validation, defect tracking · pytest |
 | **Data warehousing & OLAP** | Dimensional modeling and star schemas · SSIS, SSAS, MDX |
-| **Databases & storage** | SQL Server, Oracle Database, PostgreSQL, MySQL, SQLite, Cloud Firestore, Neo4j |
-| **Design & modeling tools** | Figma, StarUML, Mermaid |
+| **Databases & storage** | SQL Server, Oracle Database, PostgreSQL, MySQL, SQLite, Cloud Firestore |
+| **Design & modeling tools** | StarUML, Mermaid |
 | **Version control & collaboration** | Git, GitHub, Jira, Trello, ClickUp |
 | **Mobile development** | Flutter, Android, Firebase |
 | **Development**<br>AI-assisted development | Vite, Tailwind CSS<br>SQL, Python, JavaScript, TypeScript, Java, Dart, HTML, CSS |
@@ -31,7 +31,7 @@ I focus on business analysis, software testing, and data.
 | [**Digital Travel ERP**](https://github.com/tienlelttt/SE104_DigitalTravelERP)<br>Team of 4 | Tour booking, payments, and on-tour operations. 8 modules, 68 use cases, 3 portals. | **Team lead, BA, frontend, testing**<br>Specified 19 use cases and built the customer and tour guide portals. |
 | [**MediTwin**](https://github.com/haiphamt/MediTwin)<br>Team of 5 | Medication management for individuals and families. 23 use cases, 3 interfaces. | **Team lead, BA, Flutter, testing**<br>Documented requirements and built the medication cabinet, reminders, and adherence tracking. |
 | [**SignBridge**](https://github.com/tienlelttt/NT118_SignBridge)<br>Team of 2 | Two-way Vietnamese Sign Language translator for Android. 24 use cases, 1,173 sign classes. | **BA, model training, Android, testing**<br>Wrote the BRD/SRS and UML, trained the recognition models, and built the learning and account features. |
-| [**SkillGraph**](https://github.com/tienlelttt/AISC25_SkillGraph)<br>Team of 5 | Staffing recommendations and skills-gap analysis. 16 use cases, 49 business rules. AISC 2025 finalist. | **Team lead, BA, data, frontend**<br>Wrote the business documentation, prepared Neo4j data, and built the demo UI. |
+| [**SkillGraph**](https://github.com/tienlelttt/AISC25_SkillGraph)<br>Team of 5 | Staffing recommendations and skills-gap analysis. 16 use cases, 49 business rules. AISC 2025 finalist. | **Team lead, BA, data, frontend**<br>Wrote the business documentation, prepared sample data, and built the demo UI. |
 | [**BlueFood**](https://github.com/Yuu2006/IS208-Quan-ly-du-an-CNTT)<br>Team of 5 | Clean food supply chain with QR traceability. Backend API, admin web, and mobile web. | **BA, frontend, backend**<br>Specified 6 use cases, built the admin web layout, and implemented account and partner APIs. |
 | [**Bảo Hân ERP**](https://github.com/tienlelttt/IS336_Odoo)<br>Team of 3 | Odoo ERP for a bakery. Sales, purchasing, production, inventory, and accounting. [Odoo online](https://edu-uit-erp-baohan.odoo.com/odoo) (login required) | **BA, Odoo development**<br>Modeled 2 processes in BPMN 2.0. Built a near-expiry stock module, a partner REST API, and supplier evaluation in Odoo Studio. |
 | [**Startup Survival OLAP**](https://github.com/tienlelttt/IS217-OLAP)<br>Team of 2 | Data warehouse on startup outcomes. 1 fact table, 6 dimensions, 7 BI reports. | **Data cleaning, SSAS, Power BI**<br>Wrote the Python cleaning script, added SSAS hierarchies, and built reports on funding and cash runway. |
