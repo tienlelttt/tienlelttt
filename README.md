@@ -22,7 +22,7 @@ I focus on business analysis, software testing, and data.
 | **Design & modeling tools** | StarUML, Mermaid |
 | **Version control & collaboration** | Git, GitHub, Jira, Trello, ClickUp |
 | **Programming basics** | Java, PHP (basic syntax and structure) · HTML, CSS (reading level) |
-| **AI-assisted development** | Prompting AI to build course projects, then testing the results against requirements |
+| **AI-assisted development** | Turning requirements into prompts, testing and refining AI-generated features |
 
 ## Projects
 
