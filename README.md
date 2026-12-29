@@ -11,10 +11,12 @@ I focus on business analysis, software testing, and data.
 
 | Area | Skills and tools |
 | --- | --- |
-| **Business analysis** | Requirements, BRD/SRS, use cases, UML, BPMN, Figma, Jira |
-| **Software testing** | Manual, API, and end-to-end testing, PHPUnit, JUnit, pytest |
-| **Data & BI** | SQL, Python, Power BI, Looker Studio, SSAS |
-| **Development**<br>AI-assisted development | React, TypeScript, Java, Flutter, Laravel |
+| **Business analysis** | Requirements analysis, functional decomposition, BRD/SRS, use cases, business rules, acceptance criteria, BPMN 2.0, UML (use case, class, activity, and sequence diagrams), ERDs, Odoo ERP |
+| **Software testing** | Manual, API, API contract, unit, integration, end-to-end, and regression testing, test data validation, defect tracking<br>PHPUnit, JUnit, AndroidX Test, Firebase Emulator Suite, Flutter Test, pytest, GitHub Actions |
+| **Data & BI** | Data cleaning and validation, exploratory analysis, dashboards, forecasting, model benchmarking, dimensional modeling, star schemas<br>Power BI, Looker Studio, Excel PivotTables, SSIS, SSAS, MDX |
+| **Databases** | SQL Server, Oracle Database, PostgreSQL, MySQL, SQLite, Cloud Firestore, Neo4j |
+| **Development**<br>AI-assisted development | SQL, Python, JavaScript, TypeScript, Java, PHP, Dart, HTML, CSS<br>React, Next.js, Vite, Tailwind CSS, Spring Boot, Laravel, FastAPI, Node.js/Express, Flutter, Android (Java), Firebase |
+| **Tools** | Figma, StarUML, Mermaid, Git, GitHub, Jira, Trello, ClickUp |
 
 ## Projects
 
