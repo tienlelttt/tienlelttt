@@ -15,13 +15,13 @@ I focus on business analysis, software testing, and data.
 | Area | Skills and tools |
 | --- | --- |
 | **Business analysis** | Requirements analysis, BRD/SRS, use cases, business rules, acceptance criteria, BPMN, UML (activity and sequence diagrams), ERDs |
-| **Data analysis & BI** | Data cleaning and validation, exploratory analysis, dashboards, forecasting, model benchmarking · Python, Excel PivotTables, Power BI, Looker Studio |
+| **Data analysis & BI** | Data cleaning and validation, exploratory analysis, dashboards, forecasting, model benchmarking · Excel PivotTables, Power BI, Looker Studio |
 | **Software testing** | End-to-end and regression testing, test data validation, defect tracking · pytest |
 | **Data warehousing & OLAP** | Dimensional modeling and star schemas · SSIS, SSAS, MDX |
 | **Databases & storage** | SQL, SQL Server, Oracle Database, PostgreSQL, MySQL, SQLite, Cloud Firestore |
 | **Design & modeling tools** | StarUML, Mermaid |
 | **Version control & collaboration** | Git, GitHub, Jira, Trello, ClickUp |
-| **Programming basics** | Java, PHP (basic syntax and structure) · HTML, CSS (reading level) |
+| **Programming basics** | Java, PHP (basic syntax and structure) · Python, HTML, CSS (reading level) |
 | **AI-assisted development** | Turning requirements into prompts, testing and refining AI-generated features |
 
 ## Projects
@@ -34,7 +34,7 @@ I focus on business analysis, software testing, and data.
 | [**SkillGraph**](https://github.com/tienlelttt/AISC25_SkillGraph)<br>Team of 5 | Staffing recommendations and skills-gap analysis. 16 use cases, 49 business rules. AISC 2025 finalist. | **Team lead, BA, data, frontend**<br>Wrote the business documentation, prepared sample data, and built the demo UI. |
 | [**BlueFood**](https://github.com/Yuu2006/IS208-Quan-ly-du-an-CNTT)<br>Team of 5 | Clean food supply chain with QR traceability. Backend API, admin web, and mobile web. | **BA, frontend, backend**<br>Specified 6 use cases, built the admin web layout, and implemented account and partner APIs. |
 | [**Bảo Hân ERP**](https://github.com/tienlelttt/IS336_Odoo)<br>Team of 3 | Odoo ERP for a bakery. Sales, purchasing, production, inventory, and accounting. [Odoo online](https://edu-uit-erp-baohan.odoo.com/odoo) (login required) | **BA, Odoo development**<br>Modeled 2 processes in BPMN 2.0. Built a near-expiry stock module, a partner REST API, and supplier evaluation in Odoo Studio. |
-| [**Startup Survival OLAP**](https://github.com/tienlelttt/IS217-OLAP)<br>Team of 2 | Data warehouse on startup outcomes. 1 fact table, 6 dimensions, 7 BI reports. | **Data cleaning, SSAS, Power BI**<br>Wrote the Python cleaning script, added SSAS hierarchies, and built reports on funding and cash runway. |
+| [**Startup Survival OLAP**](https://github.com/tienlelttt/IS217-OLAP)<br>Team of 2 | Data warehouse on startup outcomes. 1 fact table, 6 dimensions, 7 BI reports. | **Data cleaning, SSAS, Power BI**<br>Cleaned the source data with Python, added SSAS hierarchies, and built reports on funding and cash runway. |
 | [**Retail Demand Forecasting**](https://github.com/haiphamt/IS403.R11-M5-Competition)<br>Team of 5 | 28-day sales forecasts for 30,490 Walmart product and store series. | **Data preparation, modeling**<br>Sampled 1,200 pilot series and benchmarked XGBoost and CatBoost. |
 | [**Preschool Management**](https://github.com/nvvinh-dev/Project-SE347)<br>Team of 6 | Classes, attendance, child pickup, health, tuition, and parent notices. | **Frontend**<br>Built the teacher and school health screens, including child pickup and allergy alerts. |
 
