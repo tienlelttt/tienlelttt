@@ -21,7 +21,7 @@ I focus on business analysis, software testing, and data.
 | **Databases & storage** | SQL, SQL Server, Oracle Database, PostgreSQL, MySQL, SQLite, Cloud Firestore |
 | **Design & modeling tools** | StarUML, Mermaid |
 | **Version control & collaboration** | Git, GitHub, Jira, Trello, ClickUp |
-| **Programming basics** | Java, PHP (basic syntax and structure) · Python, HTML, CSS (reading level) |
+| **Programming basics** | Java, PHP, Python, HTML, CSS |
 | **AI-assisted development** | Turning requirements into prompts, testing and refining AI-generated features |
 
 ## Projects
