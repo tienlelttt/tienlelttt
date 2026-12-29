@@ -22,7 +22,7 @@ I focus on business analysis, software testing, and data.
 | **Design & modeling tools** | Figma, StarUML, Mermaid |
 | **Version control & collaboration** | Git, GitHub, Jira, Trello, ClickUp |
 | **Mobile development** | Flutter, Android, Firebase |
-| **Development**<br>AI-assisted development | Vite, Tailwind CSS, Spring Boot, Laravel, FastAPI, Node.js/Express<br>SQL, Python, JavaScript, TypeScript, Java, PHP, Dart, HTML, CSS |
+| **Development**<br>AI-assisted development | Vite, Tailwind CSS<br>SQL, Python, JavaScript, TypeScript, Java, Dart, HTML, CSS |
 
 ## Projects
 
