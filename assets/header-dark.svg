@@ -15,10 +15,22 @@
     @media (prefers-reduced-motion:no-preference){
       .blink{transform-box:fill-box;transform-origin:center;animation:blink 6s infinite}
       .swing{transform-origin:782px 170px;animation:swing 4s ease-in-out infinite alternate}
+      .leaf{animation:fall 9s linear infinite}
     }
     @keyframes blink{0%,95%,100%{transform:scaleY(1)}97.5%{transform:scaleY(.1)}}
     @keyframes swing{from{transform:rotate(-4deg)}to{transform:rotate(5deg)}}
+    @keyframes fall{0%{transform:translate(0,-45px) rotate(-25deg);opacity:0}12%{opacity:1}25%{transform:translate(9px,-8px) rotate(20deg)}50%{transform:translate(-7px,32px) rotate(-30deg)}75%{transform:translate(8px,74px) rotate(25deg)}88%{opacity:1}100%{transform:translate(0,115px) rotate(-10deg);opacity:0}}
   </style>
+
+  <!-- lá rơi -->
+  <g>
+    <g transform="translate(108 64)"><g class="leaf" style="animation-delay:0s;animation-duration:9s"><path class="shade" d="M-9 0C-5 -6 4 -6 9 0C4 5 -5 5 -9 0Z" transform="rotate(25)"/></g></g>
+    <g transform="translate(346 82)"><g class="leaf" style="animation-delay:-2.5s;animation-duration:8s"><path class="stalk" d="M-9 0C-5 -6 4 -6 9 0C4 5 -5 5 -9 0Z" transform="rotate(30)"/></g></g>
+    <g transform="translate(420 64)"><g class="leaf" style="animation-delay:-7s;animation-duration:11s"><path class="shade" d="M-9 0C-5 -6 4 -6 9 0C4 5 -5 5 -9 0Z" transform="rotate(-20) scale(0.9)"/></g></g>
+    <g transform="translate(546 72)"><g class="leaf" style="animation-delay:-4s;animation-duration:9s"><path class="stalk" d="M-9 0C-5 -6 4 -6 9 0C4 5 -5 5 -9 0Z" transform="rotate(50) scale(0.9)"/></g></g>
+    <g transform="translate(752 62)"><g class="leaf" style="animation-delay:-1.5s;animation-duration:10s"><path class="shade" d="M-9 0C-5 -6 4 -6 9 0C4 5 -5 5 -9 0Z" transform="rotate(-25)"/></g></g>
+    <g transform="translate(836 84)"><g class="leaf" style="animation-delay:-6s;animation-duration:8s"><path class="stalk" d="M-9 0C-5 -6 4 -6 9 0C4 5 -5 5 -9 0Z" transform="rotate(35) scale(0.85)"/></g></g>
+  </g>
 
   <!-- thân trúc -->
   <g>
