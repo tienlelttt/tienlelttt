@@ -3,7 +3,7 @@
   <style>
     .name{fill:none;stroke:#f0f6fc;stroke-width:16;stroke-linecap:round;stroke-linejoin:round}
     .mark{stroke-width:10}
-    .dot{fill:#6fa84b}
+    .dot{fill:#f0f6fc}
     .fur{fill:#f4f6f1;stroke:#0d1117;stroke-width:4;stroke-linejoin:round}
     .black{fill:#46515d}
     .limb{fill:none;stroke:#46515d;stroke-width:34;stroke-linecap:round}
