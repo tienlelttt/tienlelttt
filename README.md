@@ -2,80 +2,35 @@
 
 # Tiền Lê
 
-**Business&nbsp;Analysis&nbsp;·&nbsp;Data&nbsp;&amp;&nbsp;BI&nbsp;&middot; Software&nbsp;Testing&nbsp;·&nbsp;AI&#8209;Assisted&nbsp;Dev**  
-Information Systems student at UIT.
-
-[**Featured projects ↓**](#featured-projects) · [All projects](#all-projects) · [Skills](#skills) · [Email](mailto:ttienlelttt@gmail.com)
+I am an Information Systems student at UIT.<br>
+I focus on business analysis, software testing, and data.
 
 </div>
-
-## Featured projects
-
-### [Digital Travel ERP](https://github.com/tienlelttt/SE104_DigitalTravelERP)
-
-A travel operations ERP that connects tour booking and payments with guide assignments and on-tour operations. It gives customers, tour guides, and operations staff their own portals for the same trip.
-
-**Team lead · Business analysis · Frontend · Testing**
-
-- **Team scope** · 8 ERP modules and 68 use cases.
-- **Requirements and UML** · Specified and modeled 19 use cases for digital passports, booking, payments, and promotions. Drew sequence diagrams for 20 tour product use cases.
-- **Delivery and testing** · Built the customer and tour guide portals, including checkout, guide schedules, attendance, green points, incident reports, and expense claims. Updated voucher tests to use dates relative to the test run.
-
-[Spring Boot / Oracle](https://github.com/tienlelttt/SE104_DigitalTravelERP) · [Laravel / MySQL](https://github.com/tienlelttt/DoAnWeb-TravelERP) · [Booking implementation](https://github.com/tienlelttt/SE104_DigitalTravelERP/commit/3bed28fd2a2b71cd4b7c409dcb511867254f5b0e) · [Voucher tests](https://github.com/Yuu2006/Digital-Travel_ERP/commit/f1f5f21142cda94fa572229ca416020925ce8fc7)
-
-### [MediTwin](https://github.com/haiphamt/MediTwin)
-
-A medication management app designed for individuals and families. The personal medication workflow links a digital medicine cabinet and dose reminders to adherence summaries based on logged doses.
-
-**Team lead · Requirements · Flutter development**
-
-- **Team scope** · 23 use cases for medication management, family sharing, community, and consultation.
-- **Requirements and mobile UI** · Documented workflows and implemented the medication cabinet, dose logging, and reminders in Flutter.
-- **Data integration** · Integrated five SQLite migrations and synchronized dose records with FastAPI. Derived adherence streaks and displayed 7- and 30-day views.
-
-[Use case specifications](https://github.com/haiphamt/MediTwin/blob/main/docs/02-nghiep-vu/dac-ta-use-case.md) · [SQLite integration](https://github.com/haiphamt/MediTwin/commit/091b309077c9652aefa9c195f3336e701154b0a6) · [Adherence tracking](https://github.com/haiphamt/MediTwin/commit/cb721a94bd5da2c45b1fa215f34e45f2439d8e3c) · [Project status](https://github.com/haiphamt/MediTwin/blob/main/PROJECT_STATUS.md)
-
-### [Startup Survival Data Warehouse & OLAP](https://github.com/tienlelttt/IS217-OLAP)
-
-A data warehouse and reporting project for exploring how startup outcomes vary by industry and founding cohort. An OLAP cube supports comparisons across those groups, and BI reports show funding, product–market fit, and cash runway.
-
-**Data preparation · Warehouse modeling · BI reporting**
-
-- **Team scope** · SQL Server warehouse with one fact table and six dimensions, SSIS data loading, and an SSAS cube for MDX analysis.
-- **Data preparation and modeling** · Wrote a Python cleaning script and documented the star schema. Fixed the SSIS time-key lookup and added SSAS hierarchies for outcome, industry, and founding-year cohorts.
-- **Reporting** · Built Power BI reports on funding, product–market fit, and cash runway. Validated data sources and documented the Looker Studio handoff.
-
-[Warehouse schema](https://github.com/tienlelttt/IS217-OLAP/blob/main/Database/DDL_Create_Tables.sql) · [Reporting handoff](https://github.com/tienlelttt/IS217-OLAP/blob/main/Document/Reporting/HANDOFF_REPORTING.md)
-
-## All projects
-
-| Repository | Overview and contributions |
-| --- | --- |
-| [**Digital Travel ERP**](https://github.com/tienlelttt/SE104_DigitalTravelERP) | Led business analysis and built the customer and tour guide portals for a travel operations ERP. [Laravel / MySQL version](https://github.com/tienlelttt/DoAnWeb-TravelERP) |
-| [**MediTwin**](https://github.com/haiphamt/MediTwin) | Led the medication management project and built Flutter workflows for reminders, dose logging, and adherence. |
-| [**Startup Survival Data Warehouse & OLAP**](https://github.com/tienlelttt/IS217-OLAP) | Prepared data, documented the star schema, and built Power BI reports on startup outcomes. |
-| [**Retail Demand Forecasting (Walmart M5)**](https://github.com/haiphamt/IS403.R11-M5-Competition) | Prepared the 1,200-series pilot sample and benchmarked XGBoost and CatBoost. |
-| [**BlueFood**](https://github.com/Yuu2006/IS208-Quan-ly-du-an-CNTT) | Specified six use cases for lot management and traceability. Built the admin layout, sign-in flow, and seven screen groups. Implemented account and partner APIs and contributed to shipment and lot-history APIs. [Admin UI](https://github.com/Yuu2006/IS208-Quan-ly-du-an-CNTT/commit/6c5cf0725495b56da63e5dcda8c33144521dc06c) · [API implementation](https://github.com/Yuu2006/IS208-Quan-ly-du-an-CNTT/commit/c2809805db3d4b4593787f9d85d7aa07ef1e3951) |
-| [**SkillGraph**](https://github.com/tienlelttt/AISC25_SkillGraph) | AISC 2025 finalist team project for staffing recommendations and skills-gap analysis, using Neo4j, Python, FastAPI, and Gemini API. [Facebook announcement](https://www.facebook.com/share/p/1Ljju4Lejx/) · [UIT results](https://httt.uit.edu.vn/aisc25-tong-ket-vong-chung-ket-cuoc-thi-hoc-thuat-khoa-he-thong-thong-tin-nam-2025/) |
-| [**SignBridge**](https://github.com/tienlelttt/NT118_SignBridge) | Analyzed requirements, wrote BRD/SRS and acceptance criteria, and modeled 24 use cases. Trained the sign recognition models behind a 6.6 MB LiteRT ensemble covering 1,173 classes. A two-model version reached 65.5% top-1 and 82.9% top-3 on 447 validated words from held-out signers. Implemented learning, account, journal, and settings features with local storage and Firebase. [UML documentation](https://github.com/tienlelttt/NT118_SignBridge/blob/develop/docs/brd/03_so_do_use_case_hoat_dong_tuan_tu.md) · [Model results](https://github.com/tienlelttt/NT118_SignBridge/blob/develop/README.md) |
-| [**Preschool Management System**](https://github.com/nvvinh-dev/Project-SE347) | Built teacher and school health workflows for attendance, child pickup, health records, and allergy alerts. Added absence follow-up and updated health and allergen forms. [Attendance follow-up](https://github.com/nvvinh-dev/Project-SE347/commit/27bf606f08f634ef97b2b335b09cd67e8ce11337) · [Allergy alerts](https://github.com/nvvinh-dev/Project-SE347/commit/da85b565432c7c010f1afd9449ce655091f9d07a) |
-| [**Bảo Hân ERP (Odoo 19)**](https://github.com/tienlelttt/IS336_Odoo) | Modeled bakery sales workflows and contributed to Odoo integration. |
 
 ## Skills
 
 | Area | Skills and tools |
 | --- | --- |
-| **Business analysis** | Requirements analysis, BRD/SRS, use cases, business rules, acceptance criteria, BPMN, UML (activity and sequence diagrams), ERDs |
-| **Data analysis & BI** | Data cleaning and validation, exploratory analysis, dashboards, forecasting, model benchmarking · Excel PivotTables, Power BI, Looker Studio |
-| **Software testing** | End-to-end and regression testing, test data validation, defect tracking · pytest |
-| **Data warehousing & OLAP** | Dimensional modeling and star schemas · SSIS, SSAS, MDX |
-| **Databases & storage** | SQL Server, Oracle Database, PostgreSQL, MySQL, SQLite, Cloud Firestore, Neo4j |
-| **Design & modeling tools** | Figma, StarUML, Mermaid |
-| **Version control & collaboration** | Git, GitHub, Jira, Trello, ClickUp |
-| **Mobile development** | Flutter, Android, Jetpack Compose, Firebase |
-| **Development** | React, Next.js, Vite, Tailwind CSS, Spring Boot, Laravel, FastAPI, Node.js/Express<br>SQL, Python, JavaScript, TypeScript, Java, PHP, Dart, Kotlin, HTML, CSS<br>AI-assisted development |
+| **Business analysis** | Requirements, BRD/SRS, use cases, UML, BPMN, Figma, Jira |
+| **Software testing** | Manual, API, and end-to-end testing, PHPUnit, JUnit, pytest |
+| **Data & BI** | SQL, Python, Power BI, Looker Studio, SSAS |
+| **Development**<br>AI-assisted development | React, TypeScript, Java, Flutter, Laravel |
+
+## Projects
+
+| Project | Scope | My role |
+| --- | --- | --- |
+| [**Digital Travel ERP**](https://github.com/tienlelttt/SE104_DigitalTravelERP)<br>Team of 4 | Tour booking, payments, and on-tour operations. 8 modules, 68 use cases, 3 portals. | **Team lead, BA, frontend, testing**<br>Specified 19 use cases and built the customer and tour guide portals. |
+| [**MediTwin**](https://github.com/haiphamt/MediTwin)<br>Team of 5 | Medication management for individuals and families. 23 use cases, 3 interfaces. | **Team lead, BA, Flutter, testing**<br>Documented requirements and built the medication cabinet, reminders, and adherence tracking. |
+| [**SignBridge**](https://github.com/tienlelttt/NT118_SignBridge)<br>Team of 2 | Two-way Vietnamese Sign Language translator for Android. 24 use cases, 1,173 sign classes. | **BA, model training, Android, testing**<br>Wrote the BRD/SRS and UML, trained the recognition models, and built the learning and account features. |
+| [**SkillGraph**](https://github.com/tienlelttt/AISC25_SkillGraph)<br>Team of 5 | Staffing recommendations and skills-gap analysis. 16 use cases, 49 business rules. AISC 2025 finalist. | **Team lead, BA, data, frontend**<br>Wrote the business documentation, prepared Neo4j data, and built the demo UI. |
+| [**BlueFood**](https://github.com/Yuu2006/IS208-Quan-ly-du-an-CNTT)<br>Team of 5 | Clean food supply chain with QR traceability. Backend API, admin web, and mobile web. | **BA, frontend, backend**<br>Specified 6 use cases, built the admin web layout, and implemented account and partner APIs. |
+| [**Bảo Hân ERP**](https://github.com/tienlelttt/IS336_Odoo)<br>Team of 3 | Odoo 19 for a bakery. Sales, purchasing, production, inventory, and accounting. | **BA, Odoo development**<br>Modeled 2 processes in BPMN 2.0 and built a near-expiry stock module and a partner REST API. |
+| [**Startup Survival OLAP**](https://github.com/tienlelttt/IS217-OLAP)<br>Team of 2 | Data warehouse on startup outcomes. 1 fact table, 6 dimensions, 7 BI reports. | **Data cleaning, SSAS, Power BI**<br>Wrote the Python cleaning script, added SSAS hierarchies, and built reports on funding and cash runway. |
+| [**Retail Demand Forecasting**](https://github.com/haiphamt/IS403.R11-M5-Competition)<br>Team of 5 | 28-day sales forecasts for 30,490 Walmart product and store series. | **Data preparation, modeling**<br>Sampled 1,200 pilot series and benchmarked XGBoost and CatBoost. |
+| [**Preschool Management**](https://github.com/nvvinh-dev/Project-SE347)<br>Team of 6 | Classes, attendance, child pickup, health, tuition, and parent notices. | **Frontend**<br>Built the teacher and school health screens, including child pickup and allergy alerts. |
 
 ## Leadership
 
-**Executive Committee member · Faculty of Information Systems Student Association, UIT**  
+**Executive Committee member, Faculty of Information Systems Student Association, UIT**<br>
 Coordinated events and communications with teams across the faculty and university.
