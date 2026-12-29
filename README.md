@@ -15,9 +15,9 @@ I focus on business analysis, software testing, and data.
 | Area | Skills and tools |
 | --- | --- |
 | **Business analysis** | Requirements analysis, BRD/SRS, use cases, business rules, acceptance criteria, BPMN, UML (activity and sequence diagrams), ERDs |
-| **Data analysis, BI & OLAP** | Data cleaning, dashboards, forecasting, star schemas · Excel, Power BI, Looker Studio, SSIS, SSAS, MDX |
-| **Software testing** | Manual, end-to-end, and regression testing, test data validation, defect tracking · pytest |
-| **Databases & storage** | SQL, SQL Server, Oracle Database, PostgreSQL, SQLite |
+| **Data analysis, BI & OLAP** | Data cleaning, dashboards, forecasting, star schemas, Excel, Power BI, Looker Studio, SSIS, SSAS, MDX |
+| **Software testing** | Manual, end-to-end, and regression testing, test data validation, defect tracking, pytest |
+| **Databases & storage** | SQL, SQL Server, Oracle Database, PostgreSQL |
 | **Design & modeling tools** | StarUML, Mermaid |
 | **Version control & collaboration** | Git, GitHub, Jira, Trello, ClickUp |
 | **Programming basics** | Java, PHP, Python, HTML, CSS |
